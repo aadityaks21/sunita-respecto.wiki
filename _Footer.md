@@ -1,0 +1,3 @@
+FOR ANY QUERIES REGARDING THIS AND FOR ANY VALUABLE SUGGESTIONS REGARDING ANY LAGS OR UNEASYNESS CONTACT TO aaditya.ks21@gmail.com 
+and please don't use any abusive language please..
+it would be nice to hear you... 
